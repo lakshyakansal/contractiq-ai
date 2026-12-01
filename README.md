@@ -1211,19 +1211,46 @@ See the [LICENSE](LICENSE) file for details.
 
 ---
 
+
+## Developer
+
+**Developed and maintained by Lakshya Kansal**
+
+- **Role:** Backend & AI Developer
+- **Focus:** Java Backend Engineering, API Infrastructure, AI Integration
+- **GitHub:** [Lakshya1126](https://github.com/Lakshya1126)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/lakshya-kansal-a8682a325/)
+
+---
+
 ## Project Information
 
-**Project:** ContractIQ AI  
-**Category:** Backend Engineering / Artificial Intelligence / Developer Tools  
-**Architecture:** Modular, service-oriented  
-**Backend:** Java 21 + Spring Boot 3  
-**AI Service:** Python 3.12 + FastAPI  
-**Frontend:** React + TypeScript + Vite  
-**Database:** PostgreSQL  
-**Infrastructure:** Docker + GitHub Actions  
+| Attribute | Details |
+|---|---|
+| Project Name | ContractIQ AI |
+| Developer | Lakshya Kansal |
+| Category | Backend Engineering / AI / Developer Tools |
+| Backend | Java 21, Spring Boot 3 |
+| AI Service | Python 3.12, FastAPI |
+| Frontend | React, TypeScript, Vite |
+| Database | PostgreSQL |
+| AI Runtime | Ollama, Qwen 2.5 3B (Optional) |
+| Infrastructure | Docker, Docker Compose |
+| CI/CD | GitHub Actions |
+| License | MIT |
 
 ### Project Vision
 
-ContractIQ AI aims to make API evolution safer, more transparent, and more predictable by bringing deterministic compatibility analysis and AI-assisted engineering guidance into the software development lifecycle.
+Making API evolution safer, more transparent, and more predictable through deterministic compatibility analysis and AI-assisted engineering guidance.
 
 **Build APIs with confidence. Detect breaking changes before production.**
+
+---
+
+<p align="center">
+  <strong>Designed & Developed by Lakshya Kansal</strong>
+</p>
+
+<p align="center">
+  If you find this project useful, consider giving the repository a ⭐
+</p>
