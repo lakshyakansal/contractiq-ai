@@ -4,12 +4,36 @@
 
 **Detect Breaking API Changes Before They Reach Production.**
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-21-orange?logo=openjdk" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-3-6DB33F?logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-TypeScript-3178C6?logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-Frontend-646CFF?logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-Containerization-2496ED?logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-2088FF?logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ollama-Optional%20AI-black?logo=ollama&logoColor=white" />
+</p>
+
+<p align="center">
+  <strong>Developed by Lakshya Kansal</strong>
+</p>
+
+<p align="center">
+  Backend Engineering | Artificial Intelligence | API Infrastructure
+</p>
+
+---
+
 ContractIQ AI is an intelligent API contract analysis platform that compares OpenAPI specifications, detects potentially breaking changes, evaluates API compatibility, and generates actionable migration guidance.
 
-Built with Java 21, Spring Boot, Python, FastAPI, React, TypeScript, and PostgreSQL, the platform helps backend engineers identify API contract risks before deploying new versions.
+Built using Java 21, Spring Boot 3, Python, FastAPI, React, TypeScript, and PostgreSQL, the platform helps backend engineers identify API contract risks before deploying new versions.
 
 Unlike AI-only analysis tools, ContractIQ AI uses a **deterministic compatibility engine** for change detection. Its optional LLM-powered service is responsible exclusively for explaining findings and suggesting migration strategies.
 
+---
 ---
 
 ## Table of Contents
