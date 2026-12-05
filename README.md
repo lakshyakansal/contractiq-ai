@@ -1251,4 +1251,8 @@ Making API evolution safer, more transparent, and more predictable through deter
   <strong>Designed & Developed by Lakshya Kansal</strong>
 </p>
 
-
+<p align="center">
+  If you find this project useful, consider giving the repository a ⭐
+</p><p align="center">
+  If you find this project useful, consider giving the repository a ⭐
+</p>
